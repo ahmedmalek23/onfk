@@ -1,0 +1,33 @@
+{
+  "login_url": "https://inscriptic.onefd.edu.dz/login",
+  "status_url": "https://inscriptic.onefd.edu.dz/status",
+  "engine": "auto",
+  "verify_ssl": "auto",
+  "headless": true,
+  "monitor_enabled": true,
+  "monitor_minutes": 10,
+  "night_mode": false,
+  "timeout": 30,
+  "sel_username": [
+    "input[name='username']",
+    "input[name='login']",
+    "input[type='text']"
+  ],
+  "sel_password": [
+    "input[name='password']",
+    "input[type='password']"
+  ],
+  "sel_captcha_img": [
+    "img[src*='captcha']",
+    "img[alt*='captcha' i]",
+    "form img"
+  ],
+  "sel_captcha_input": [
+    "input[name*='captcha' i]",
+    "input[placeholder*='التحقق']"
+  ],
+  "sel_submit": [
+    "button[type='submit']",
+    "input[type='submit']"
+  ]
+}

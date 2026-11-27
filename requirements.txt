@@ -1,0 +1,5 @@
+PyQt5>=5.15
+selenium>=4.15
+requests>=2.31
+pdfplumber>=0.10
+PyPDF2>=3.0
